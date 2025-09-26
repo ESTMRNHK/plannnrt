@@ -1,0 +1,57 @@
+{
+  "events": [
+    {
+      "id": "e_20250926_0900",
+      "type": "event",
+      "title": "Project Review Meeting",
+      "date": "2025-09-27T09:00:00",
+      "duration": 60,
+      "priority": "high",
+      "tags": ["work", "meeting"],
+      "recurrence": "none",
+      "description": "Final review of the Q3 metrics before client delivery.",
+      "attachments": []
+    },
+    {
+      "id": "e_20250926_1400",
+      "type": "task",
+      "title": "Fix Footer Bug",
+      "date": "2025-09-26T14:00:00",
+      "duration": 120,
+      "priority": "medium",
+      "tags": ["work", "dev"],
+      "recurrence": "daily",
+      "description": "The footer is overlapping content on mobile views. Needs a flex-box fix.",
+      "attachments": []
+    }
+  ],
+  "notes": [
+    {
+      "id": "n_20250925_001",
+      "title": "Key Learnings from Workshop",
+      "content": "<h1>Microservices Architecture</h1><p>Focus on **decoupling** and **resilience**. Use a service mesh like Istio. Remember to manage distributed transactions carefully!</p><p>Video: <iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/dQw4w9WgXcQ\" frameborder=\"0\" allowfullscreen></iframe></p>",
+      "tags": ["tech", "learning"],
+      "createdAt": "2025-09-25T10:00:00",
+      "updatedAt": "2025-09-25T12:30:00",
+      "attachments": [
+        {
+          "id": "f_1",
+          "name": "workshop_summary.pdf",
+          "size": 450000,
+          "mimeType": "application/pdf",
+          "blobKey": "pdf_placeholder_1"
+        }
+      ],
+      "versionHistory": ["2025-09-25T10:00:00"]
+    }
+  ],
+  "files": [
+    {
+      "id": "f_1",
+      "name": "workshop_summary.pdf",
+      "size": 450000,
+      "mimeType": "application/pdf",
+      "blobKey": "pdf_placeholder_1"
+    }
+  ]
+}
